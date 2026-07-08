@@ -887,6 +887,81 @@ figcaption {
     #02111f;
 }
 
+.estuary-demo-section {
+  min-height: 100vh;
+  background:
+    linear-gradient(135deg, rgba(0, 169, 199, 0.16), rgba(0, 81, 132, 0.9)),
+    #05314f;
+}
+
+.estuary-demo-heading {
+  max-width: 1080px;
+}
+
+.estuary-demo-heading h2 {
+  max-width: 980px;
+  font-size: clamp(38px, 5vw, 72px);
+  line-height: 1.12;
+}
+
+.estuary-demo-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.48fr) minmax(320px, 0.52fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.estuary-demo-media {
+  min-height: 560px;
+  background: #010913;
+  border: 1px solid rgba(94, 231, 255, 0.28);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.estuary-demo-media video {
+  width: 100%;
+  height: 100%;
+  min-height: 560px;
+  object-fit: contain;
+  background: #010913;
+}
+
+.estuary-demo-copy {
+  display: grid;
+  gap: 16px;
+}
+
+.estuary-demo-copy article {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 272px;
+  padding: clamp(28px, 3.4vw, 44px);
+  background: rgba(8, 70, 112, 0.72);
+  border: 1px solid rgba(94, 231, 255, 0.28);
+}
+
+.estuary-demo-copy span {
+  display: block;
+  margin-bottom: clamp(28px, 5vw, 58px);
+  color: #82efff;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.estuary-demo-copy h3 {
+  color: #ffffff;
+  font-size: clamp(26px, 2.8vw, 42px);
+  line-height: 1.16;
+}
+
+.estuary-demo-copy p {
+  margin: 0;
+  color: rgba(246, 251, 255, 0.88);
+  font-size: 17px;
+}
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1035,6 +1110,7 @@ figcaption {
   .evidence-row,
   .flow-board,
   .data-viz-layout,
+  .estuary-demo-layout,
   .gallery,
   .question-grid {
     grid-template-columns: 1fr;
@@ -1061,7 +1137,9 @@ figcaption {
   }
 
   .data-viz-media,
-  .data-viz-media video {
+  .data-viz-media video,
+  .estuary-demo-media,
+  .estuary-demo-media video {
     min-height: 360px;
   }
 
