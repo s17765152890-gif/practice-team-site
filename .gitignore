@@ -6,4 +6,13 @@ Thumbs.db
 assets/d516ee8e8e29f575f7a479b4d6ab3256_raw.mp4
 assets/WeChat_20240719131251.mp4
 assets/QQ202678-21522-HD.mp4
+
+# Local extraction/debug artifacts.
+ppt_extract_hazards/
+diff_index.txt
+fix.js
+index_head.html
+hazard-desktop-*.png
+hazard-mobile-*.png
+assets/hazard-slides/
 assets/视频1.mp4

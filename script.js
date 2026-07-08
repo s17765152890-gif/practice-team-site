@@ -108,3 +108,78 @@ saveEdit.addEventListener("click", async () => {
     console.error(error);
   }
 });
+
+// Scroll-linked sequence animation
+document.addEventListener("DOMContentLoaded", () => {
+  const canvas = document.getElementById("creative-canvas");
+  const section = document.querySelector(".scroll-video-section");
+  const overlay = document.querySelector(".scroll-video-overlay");
+
+  if (canvas && section) {
+    const context = canvas.getContext("2d");
+    const frameCount = 58;
+    const currentFrame = index => (
+      `./assets/creative-frames/frame_${(index + 1).toString().padStart(4, '0')}.jpg`
+    );
+
+    const images = [];
+
+    // Set canvas dimensions to match the extracted frames aspect ratio
+    canvas.width = 3840;
+    canvas.height = 2160;
+
+    // Load initial frame immediately
+    const img0 = new Image();
+    img0.src = currentFrame(0);
+    img0.onload = () => {
+      context.drawImage(img0, 0, 0);
+    };
+
+    // Preload all frames
+    for (let i = 0; i < frameCount; i++) {
+      const img = new Image();
+      img.src = currentFrame(i);
+      images.push(img);
+    }
+
+    const updateImageOnScroll = () => {
+      const rect = section.getBoundingClientRect();
+      const windowHeight = window.innerHeight;
+
+      const scrollableDistance = rect.height - windowHeight;
+
+      let progress = 0;
+      if (rect.top <= 0 && scrollableDistance > 0) {
+        progress = Math.abs(rect.top) / scrollableDistance;
+        progress = Math.min(1, Math.max(0, progress));
+      } else if (rect.top > 0) {
+        progress = 0;
+      } else {
+        progress = 1;
+      }
+
+      const frameIndex = Math.min(
+        frameCount - 1,
+        Math.floor(progress * frameCount)
+      );
+
+      requestAnimationFrame(() => {
+        if (images[frameIndex] && images[frameIndex].complete) {
+          context.drawImage(images[frameIndex], 0, 0);
+        }
+      });
+
+      if (overlay) {
+        // 文字框往后推迟 9 帧出现（大约从第 17 帧开始）
+        if (frameIndex >= 17 && progress < 0.95) {
+          overlay.classList.add("visible");
+        } else {
+          overlay.classList.remove("visible");
+        }
+      }
+    };
+
+    window.addEventListener("scroll", updateImageOnScroll, { passive: true });
+    updateImageOnScroll();
+  }
+});
