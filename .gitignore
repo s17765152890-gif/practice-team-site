@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local-only original footage. GitHub rejects files over 100 MB.
+assets/d516ee8e8e29f575f7a479b4d6ab3256_raw.mp4
+assets/WeChat_20240719131251.mp4
+assets/QQ202678-21522-HD.mp4
+assets/视频1.mp4

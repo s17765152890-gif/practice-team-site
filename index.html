@@ -1,0 +1,292 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智护蓝海实践队 | 海墙实践成果展示</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <img src="./assets/logo.png" alt="智护蓝海实践队队徽" />
+        <span>智护蓝海实践队</span>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="#pain">安全痛点</a>
+        <a href="#route">调研路线</a>
+        <a href="#prototype">系统原型</a>
+        <a href="#questions">访谈清单</a>
+      </nav>
+      <div class="editor-controls" aria-label="页面文字编辑">
+        <button class="editor-button edit-toggle" type="button">编辑</button>
+        <button class="editor-button save-edit" type="button" hidden>保存</button>
+        <button class="editor-button cancel-edit" type="button" hidden>取消</button>
+        <span class="editor-status" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <video class="hero-media" src="./assets/hero-video-web.mp4" poster="./assets/hero-video-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="临港海岸动态背景"></video>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">上海海事大学 · 暑期社会实践成果转化</p>
+          <h1>海墙智慧海滩数字孪生管理平台</h1>
+          <p class="hero-copy">围绕海滩开放管理中的预警滞后、数据分散、救援决策经验化等问题，实践队以“海墙”系统原型为核心， 面向上海海事局与交通运输部东海救助局开展调研，收集专业优化建议，推动事前预警与事后救援能力落地。</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#prototype">查看系统演示</a>
+            <a class="secondary-action" href="#questions">明日调研准备</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="核心成果">
+          <div>
+            <strong>完整演示项目</strong>
+            <span>UE 数字孪生原型 · 风险区域可视化 · 搜救范围模拟</span>
+          </div>
+          <div>
+            <strong>两类专业场景</strong>
+            <span>事前预警板块对接海事执法，应急救援板块对接救助流程</span>
+          </div>
+          <div>
+            <strong>调研转化目标</strong>
+            <span>问卷、访谈、系统演示、设备与流程建议收集</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section intro-section" id="team">
+        <div class="section-heading">
+          <p class="eyebrow">TEAM PROFILE</p>
+          <h2>智护蓝海实践队拥有扎实的技术积累</h2>
+        </div>
+        <div class="intro-grid">
+          <div class="team-card">
+            <img src="./assets/logo.png" alt="智护蓝海实践队队徽" />
+            <div>
+              <h3>智护蓝海实践队</h3>
+              <p>依托“海墙”智慧海滩数字孪生管理平台，围绕临港海岸开放治理、海岸风险识别、海上救助协同和青少年科普教育开展实践。</p>
+            </div>
+          </div>
+          <div class="metric-strip">
+            <div><strong>3</strong><span>核心板块</span></div>
+            <div><strong>2</strong><span>重点走访单位</span></div>
+            <div><strong>1</strong><span>系统原型闭环</span></div>
+          </div>
+          <figure class="image-feature">
+            <img src="./assets/field-team-a.jpg" alt="实践队成员现场展示" />
+            <figcaption>现场展示与成果交流</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section pain-section" id="pain">
+        <div class="section-heading">
+          <p class="eyebrow">TRACE THE PROBLEM</p>
+          <h2>安全痛点溯源：从“封起来”到“看得懂、管得住”</h2>
+        </div>
+        <div class="pain-grid">
+          <article>
+            <span>01</span>
+            <h3>风险区域识别难</h3>
+            <p>潮沟、离岸流、浅滩淹没等海岸动力过程变化快，传统人工巡查难以连续判断空间风险。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>预警表达不够直观</h3>
+            <p>游客往往只能看到警示标识，却看不到危险边界、风险等级与撤离路径，安全提示难以形成即时行为引导。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>救援决策链条分散</h3>
+            <p>落水位置、水文条件、漂移预测和搜救范围常由多源信息拼接，现场处置需要更快速的数据汇聚与推演工具。</p>
+          </article>
+        </div>
+        <div class="evidence-row">
+          <img src="./assets/warning-sign.jpg" alt="海岸封控与警示牌" />
+          <img src="./assets/field-layout.jpg" alt="海滩现场空间布设示意图" />
+        </div>
+      </section>
+
+      <section class="section route-section" id="route">
+        <div class="section-heading">
+          <p class="eyebrow">FIELD RESEARCH</p>
+          <h2>两条专业线：事前预警与事后救援</h2>
+        </div>
+        <div class="route-layout">
+          <div class="timeline">
+            <article class="timeline-item active">
+              <time>7月9日 9:30</time>
+              <h3>交通运输部东海救助局</h3>
+              <p>梳理典型救助案例与装备流程，验证漂移模拟、搜救范围生成、救助资源调度等功能假设。</p>
+              <strong>事后救援板块</strong>
+            </article>
+            <article class="timeline-item">
+              <time>7月9日 14:00</time>
+              <h3>上海海事局黄浦分局</h3>
+              <p>聚焦应急处置与执法管理，访谈一线人员对风险分级、预警发布、巡查协同与系统接入的需求。</p>
+              <strong>事前预警板块</strong>
+            </article>
+          </div>
+          <figure>
+            <img src="./assets/route-map.jpg" alt="上海实践走访路线图" />
+            <figcaption>实践走访路线与成果转化节点</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section prototype-section" id="prototype">
+        <div class="section-heading">
+          <p class="eyebrow">SYSTEM PROTOTYPE</p>
+          <h2>智护蓝海系统原型：  前中后全流程闭环守护</h2>
+        </div>
+        <div class="prototype-shell">
+          <div class="demo-tabs" role="tablist" aria-label="系统模块切换">
+            <button class="tab active" type="button" data-tab="warn">预判预警</button>
+            <button class="tab" type="button" data-tab="rescue">模拟搜救</button>
+            <button class="tab" type="button" data-tab="twin">数字孪生</button>
+          </div>
+          <div class="demo-stage">
+            <article class="demo-panel active" data-panel="warn">
+              <video src="./assets/field-clip-web.mp4" controls muted playsinline preload="metadata"></video>
+              <div>
+                <h3>智慧海墙预判</h3>
+                <p>融合地形、水文、人员识别与风险算法，输出危险区域、风险等级和现场提示建议。</p>
+                <ul>
+                  <li>潮沟淹没与离岸风险可视化</li>
+                  <li>面向执法人员的风险问卷与建议回收</li>
+                  <li>为开放式海岸管理提供分级管控依据</li>
+                </ul>
+                <img class="panel-inline-image" src="./assets/risk-factor-map.png" alt="海滩风险因子热力图" />
+              </div>
+            </article>
+            <article class="demo-panel" data-panel="rescue">
+              <video src="./assets/prototype-clip-a.mp4" controls muted playsinline preload="metadata"></video>
+              <div>
+                <h3>事后救援模拟</h3>
+                <p>基于落水位置与水文条件进行漂移推演，辅助形成搜救范围、优先搜索方向与资源协同建议。</p>
+                <ul>
+                  <li>落水地点、潮流、风场等要素快速录入</li>
+                  <li>推演人员漂移路径和搜索热区</li>
+                  <li>面向救援人员收集流程适配建议</li>
+                </ul>
+              </div>
+            </article>
+            <article class="demo-panel" data-panel="twin">
+              <video src="./assets/prototype-clip-b.mp4" controls muted playsinline preload="metadata"></video>
+              <div>
+                <h3>数字孪生交互</h3>
+                <p>通过三维场景把看不见的海岸动力过程转化为可展示、可演示、可复盘的管理界面。</p>
+                <ul>
+                  <li>三维海岸场景与二维热力图联动</li>
+                  <li>应急推演、科普教育和管理汇报共用</li>
+                  <li>完整系统原型可现场演示</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="flow-board">
+          <img src="./assets/flow-system.jpg" alt="海墙前中后全流程系统图" />
+          <img src="./assets/output-matrix.jpg" alt="实践队成果包装矩阵" />
+        </div>
+      </section>
+
+      <section class="section data-viz-section" id="data-viz">
+        <div class="section-heading">
+          <p class="eyebrow">DATA VISUALIZATION</p>
+          <h2>深耕数据可视化，让数据更加直观</h2>
+        </div>
+        <div class="data-viz-layout">
+          <div class="data-viz-media">
+            <video src="./assets/rescue-demo-web.mp4" controls muted playsinline preload="metadata"></video>
+          </div>
+          <div class="data-viz-copy">
+            <article>
+              <span>01</span>
+              <h3>3D 流场数据还原</h3>
+              <p>将潮流、波浪与近岸动力过程转化为可观察的三维流场，帮助管理人员直观看到风险如何生成、移动与扩散。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>3D 海底地形还原</h3>
+              <p>结合高精度地形数据重建潮沟、浅滩、岸线与水下地貌，为风险预判、搜救推演和科普展示提供统一空间底座。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section data-viz-section data-viz-slicer-section" id="data-slicer">
+        <div class="section-heading">
+          <p class="eyebrow">DATA SLICER</p>
+          <h2>以经纬解剖器精准剖析，让数据可定位、可切片、可汇报</h2>
+        </div>
+        <div class="data-viz-layout data-viz-layout-reverse">
+          <div class="data-viz-media">
+            <video src="./assets/data-slicer-clip-0058-0122-encoded.mp4" controls muted playsinline preload="metadata"></video>
+          </div>
+          <div class="data-viz-copy">
+            <article>
+              <span>01</span>
+              <h3>经纬平面精准剖析</h3>
+              <p>通过经纬解剖器快速定位指定经度、纬度与时刻，生成某时刻某经平面的盐度、流速等剖面结果。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>一键生成汇报文档</h3>
+              <p>将关键图层、剖面结果、参数说明与分析结论自动整理为 Word 汇报材料，降低科研成果向管理表达的转化成本。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section">
+        <div class="section-heading">
+          <p class="eyebrow">RESEARCH MATERIAL</p>
+          <h2>寓教于乐、全面发展</h2>
+        </div>
+        <div class="gallery">
+          <figure><img src="./assets/prototype-demo.jpg" alt="系统原型现场演示" /><figcaption>系统原型演示</figcaption></figure>
+          <figure><img src="./assets/lab-equipment.png" alt="调研设备与实验环境" /><figcaption>设备与数据采集</figcaption></figure>
+          <figure><img src="./assets/education-scene.png" alt="科普教育现场" /><figcaption>科普教育转化</figcaption></figure>
+          <figure><img src="./assets/digital-twin.png" alt="数字孪生展示画面" /><figcaption>数字孪生展示</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="section questions-section" id="questions">
+        <div class="section-heading">
+          <p class="eyebrow">INTERVIEW BRIEF</p>
+          <h2>明日调研问题清单</h2>
+        </div>
+        <div class="question-grid">
+          <article>
+            <h3>给上海海事局黄浦分局</h3>
+            <ol>
+              <li>海岸游客安全管理中，哪些风险最需要提前识别和分级？</li>
+              <li>一线执法人员希望系统预警以什么形式推送，文字、地图、热力图还是广播联动？</li>
+              <li>风险区域封控、巡查、劝离和信息发布之间，目前最耗时的环节是什么？</li>
+              <li>如果接入智护蓝海系统原型，哪些数据或审批流程需要优先适配？</li>
+            </ol>
+          </article>
+          <article>
+            <h3>给交通运输部东海救助局</h3>
+            <ol>
+              <li>典型落水或失踪案例中，初始信息通常缺失哪些关键要素？</li>
+              <li>搜救范围划定最依赖哪些现场数据，潮流、风向、地形还是目击位置？</li>
+              <li>模拟漂移结果要达到什么表达精度，才有助于指挥和资源调配？</li>
+              <li>救援装备、人员协同与系统推演之间，最需要优化的接口在哪里？</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>智护蓝海实践队</span>
+      <span>智慧海滩数字孪生管理平台成果展示</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
