@@ -500,7 +500,9 @@ figcaption {
 .route-layout figure img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 24px;
+  background: #f7f9fa;
 }
 
 .hazard-section {
@@ -510,22 +512,31 @@ figcaption {
 }
 
 .hazard-intro {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding-bottom: clamp(34px, 5vw, 68px);
+  max-width: none;
+  margin: 0;
+  padding: clamp(80px, 8vw, 120px) clamp(20px, 5vw, 72px);
+  background: linear-gradient(135deg, #0a2438 0%, #04101a 100%);
+  text-align: center;
 }
 
 .hazard-intro h2 {
   max-width: 900px;
-  margin: 0;
+  margin: 0 auto;
   font-size: clamp(34px, 4.8vw, 64px);
   line-height: 1.12;
+  color: #ffffff;
 }
 
 .hazard-intro p:not(.eyebrow) {
   max-width: 880px;
-  margin: 22px 0 0;
+  margin: 22px auto 0;
   font-size: clamp(16px, 1.6vw, 20px);
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.hazard-intro .eyebrow {
+  margin-bottom: 16px;
+  color: #00e5ff;
 }
 
 .hazard-page {
@@ -549,6 +560,11 @@ figcaption {
 
 .hazard-page-rip {
   background: linear-gradient(135deg, rgba(229, 247, 251, 0.86), rgba(255, 255, 255, 0.94));
+}
+
+.hazard-page-channel-case {
+  grid-template-columns: minmax(320px, 0.72fr) minmax(0, 1.28fr);
+  background: linear-gradient(135deg, rgba(229, 241, 248, 0.94), rgba(255, 255, 255, 0.98));
 }
 
 .hazard-page-mud {
@@ -648,6 +664,7 @@ figcaption {
 
 .hazard-main-image,
 .hazard-image-row figure,
+.hazard-slide-showcase,
 .hazard-slide-thumb {
   position: relative;
   margin: 0;
@@ -686,6 +703,14 @@ figcaption {
 
 .hazard-slide-thumb img {
   height: 260px;
+}
+
+.hazard-slide-showcase img {
+  width: 100%;
+  height: clamp(420px, 64vw, 760px);
+  object-fit: contain;
+  padding: 16px;
+  background: #172231;
 }
 
 .prototype-section {

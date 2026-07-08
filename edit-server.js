@@ -24,7 +24,7 @@ function encodeText(text) {
 
 function editableEntries(html) {
   const pattern =
-    /<(h1|h2|h3|p|li|strong|span|time|figcaption)\b([^>]*)>([\s\S]*?)<\/\1>/g;
+    /<(h1|h2|h3|p|li|strong|span|time|figcaption)\b([^>]*)>([^<>]*)<\/\1>/g;
   const entries = [];
   let match;
 
